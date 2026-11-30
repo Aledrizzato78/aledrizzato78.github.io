@@ -1,2 +1,2 @@
-// Gerado automaticamente em 2026-11-27 06:49:02
-window.BACKEND_URL = 'https://gathering-cables-batch-nicole.trycloudflare.com'
+// Gerado automaticamente em 2026-11-30 06:06:44
+window.BACKEND_URL = 'https://visible-vol-battle-kitty.trycloudflare.com'
