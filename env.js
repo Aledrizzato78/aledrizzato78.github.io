@@ -1,2 +1,2 @@
-// Gerado automaticamente em 2026-11-30 06:06:44
-window.BACKEND_URL = 'https://visible-vol-battle-kitty.trycloudflare.com'
+// Gerado automaticamente em 2026-12-01 06:48:41
+window.BACKEND_URL = 'https://internship-positive-phrase-met.trycloudflare.com'
