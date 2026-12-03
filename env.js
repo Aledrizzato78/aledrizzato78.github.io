@@ -1,2 +1,2 @@
-// Gerado automaticamente em 2026-12-02 06:48:53
-window.BACKEND_URL = 'https://decent-asbestos-booking-trails.trycloudflare.com'
+// Gerado automaticamente em 2026-12-03 06:56:06
+window.BACKEND_URL = 'https://temporarily-succeed-rebate-reverse.trycloudflare.com'
