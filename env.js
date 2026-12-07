@@ -1,2 +1,2 @@
-// Gerado automaticamente em 2026-12-03 06:56:06
-window.BACKEND_URL = 'https://temporarily-succeed-rebate-reverse.trycloudflare.com'
+// Gerado automaticamente em 2026-12-07 06:11:14
+window.BACKEND_URL = 'https://gst-clips-brunette-differ.trycloudflare.com'
