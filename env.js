@@ -1,2 +1,2 @@
-// Gerado automaticamente em 2026-12-07 06:11:14
-window.BACKEND_URL = 'https://gst-clips-brunette-differ.trycloudflare.com'
+// Gerado automaticamente em 2026-12-07 06:54:42
+window.BACKEND_URL = 'https://maker-elect-limits-albums.trycloudflare.com'
