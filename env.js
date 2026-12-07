@@ -1,2 +1,2 @@
-// Gerado automaticamente em 2026-12-07 08:41:48
-window.BACKEND_URL = 'https://funeral-salon-expert-singles.trycloudflare.com'
+// Gerado automaticamente em 2026-12-07 09:10:36
+window.BACKEND_URL = 'https://scenes-waterproof-selected-constitute.trycloudflare.com'
