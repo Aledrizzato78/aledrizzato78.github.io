@@ -1,2 +1,2 @@
-// Gerado automaticamente em 2026-12-07 09:10:36
-window.BACKEND_URL = 'https://scenes-waterproof-selected-constitute.trycloudflare.com'
+// Gerado automaticamente em 2026-12-08 06:26:36
+window.BACKEND_URL = 'https://jul-composer-blocks-physiology.trycloudflare.com'
