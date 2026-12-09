@@ -1,2 +1,2 @@
-// Gerado automaticamente em 2026-12-08 06:26:36
-window.BACKEND_URL = 'https://jul-composer-blocks-physiology.trycloudflare.com'
+// Gerado automaticamente em 2026-12-09 08:20:46
+window.BACKEND_URL = 'https://variable-validity-commissioner-lauderdale.trycloudflare.com'
