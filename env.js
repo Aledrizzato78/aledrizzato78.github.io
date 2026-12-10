@@ -1,2 +1,2 @@
-// Gerado automaticamente em 2026-12-09 08:20:46
-window.BACKEND_URL = 'https://variable-validity-commissioner-lauderdale.trycloudflare.com'
+// Gerado automaticamente em 2026-12-10 07:30:59
+window.BACKEND_URL = 'https://organisms-apparent-instruments-scholarships.trycloudflare.com'
