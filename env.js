@@ -1,2 +1,2 @@
-// Gerado automaticamente em 2026-12-10 07:30:59
-window.BACKEND_URL = 'https://organisms-apparent-instruments-scholarships.trycloudflare.com'
+// Gerado automaticamente em 2026-12-11 05:50:15
+window.BACKEND_URL = 'https://emacs-beginning-specs-hang.trycloudflare.com'
